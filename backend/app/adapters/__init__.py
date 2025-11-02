@@ -1,0 +1,1 @@
+# Makes 'backend.app.adapters' a Python package

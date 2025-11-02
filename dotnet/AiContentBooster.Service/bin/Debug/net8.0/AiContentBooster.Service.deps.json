@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "AiContentBooster.Service/1.0.0": {
+        "dependencies": {
+          "AiContentBooster.Algorithms": "1.0.0"
+        },
+        "runtime": {
+          "AiContentBooster.Service.dll": {}
+        }
+      },
+      "AiContentBooster.Algorithms/1.0.0": {
+        "runtime": {
+          "AiContentBooster.Algorithms.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AiContentBooster.Service/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AiContentBooster.Algorithms/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

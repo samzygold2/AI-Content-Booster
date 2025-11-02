@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "dotnet", "dotnet", "{71E6E750-85FD-B5BC-4321-E01377EC6231}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AiContentBooster.Algorithms", "dotnet\AiContentBooster.Algorithms\AiContentBooster.Algorithms.csproj", "{07BE1393-E49B-48D8-8CA3-BEB25BF16936}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AiContentBooster.Service", "dotnet\AiContentBooster.Service\AiContentBooster.Service.csproj", "{69BF2E10-304F-AFF0-D1C5-CF12551F9ED7}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{07BE1393-E49B-48D8-8CA3-BEB25BF16936}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07BE1393-E49B-48D8-8CA3-BEB25BF16936}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07BE1393-E49B-48D8-8CA3-BEB25BF16936}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07BE1393-E49B-48D8-8CA3-BEB25BF16936}.Release|Any CPU.Build.0 = Release|Any CPU
+		{69BF2E10-304F-AFF0-D1C5-CF12551F9ED7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69BF2E10-304F-AFF0-D1C5-CF12551F9ED7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69BF2E10-304F-AFF0-D1C5-CF12551F9ED7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69BF2E10-304F-AFF0-D1C5-CF12551F9ED7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{07BE1393-E49B-48D8-8CA3-BEB25BF16936} = {71E6E750-85FD-B5BC-4321-E01377EC6231}
+		{69BF2E10-304F-AFF0-D1C5-CF12551F9ED7} = {71E6E750-85FD-B5BC-4321-E01377EC6231}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {54769E38-8024-4285-9944-0D5E11EC1730}
+	EndGlobalSection
+EndGlobal

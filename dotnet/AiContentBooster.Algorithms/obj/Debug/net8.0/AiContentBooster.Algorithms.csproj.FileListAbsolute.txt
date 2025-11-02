@@ -1,0 +1,11 @@
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\bin\Debug\net8.0\AiContentBooster.Algorithms.deps.json
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\bin\Debug\net8.0\AiContentBooster.Algorithms.dll
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\bin\Debug\net8.0\AiContentBooster.Algorithms.pdb
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\obj\Debug\net8.0\AiContentBooster.Algorithms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\obj\Debug\net8.0\AiContentBooster.Algorithms.AssemblyInfoInputs.cache
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\obj\Debug\net8.0\AiContentBooster.Algorithms.AssemblyInfo.cs
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\obj\Debug\net8.0\AiContentBooster.Algorithms.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\obj\Debug\net8.0\AiContentBooster.Algorithms.dll
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\obj\Debug\net8.0\refint\AiContentBooster.Algorithms.dll
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\obj\Debug\net8.0\AiContentBooster.Algorithms.pdb
+C:\Users\ASUS\Documents\AI-Content-Booster\dotnet\AiContentBooster.Algorithms\obj\Debug\net8.0\ref\AiContentBooster.Algorithms.dll
